@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node merge-json.cjs && json-server --watch db.json --host 0.0.0.0 --port $PORT"
+    "merge": "node merge-json.cjs",
+    "start": "json-server --watch db.json --host 0.0.0.0 --port $PORT"
   },
   "dependencies": {
     "json-server": "^0.17.4"
